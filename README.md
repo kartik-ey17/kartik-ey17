@@ -1,16 +1,14 @@
-<div align="center">
+ <div align="center">
 
-# Kartikey Srivastava
-
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1929,40:18344D,100:79AFCB&height=190&section=header&text=Kartikey%20Srivastava&fontSize=38&fontColor=EAF6FF&fontAlignY=38&desc=Building%20systems%20worth%20understanding.&descSize=14&descAlignY=60&descColor=C8E3F3" width="100%" />
 
 <br>
 
-<img src="./assets/ascii-art (1).png" width="380" height="400" />
+**Computer Science Student · Systems · AI Infrastructure · Open Source**
 
 <br>
 
-[LeetCode](https://leetcode.com/u/itsoKay/) · [LinkedIn](https://linkedin.com/in/kartikey-srivastava17)
+[LeetCode](https://leetcode.com/u/itsoKay/) · [LinkedIn](https://linkedin.com/in/kartikey-srivastava17) · [GitHub](https://github.com/kartik-ey17)
 
 </div>
 
@@ -18,28 +16,45 @@
 
 <div align="center">
 
-## About
+## ❄️ About
 
 </div>
 
-I'm a Computer Science student who likes building things and understanding
-what happens underneath them.
+I'm a Computer Science student interested in understanding how software works beneath the abstractions and building reliable systems around that knowledge.
 
-I spend most of my time moving between **full-stack development, systems,
-AI, and algorithms** ; usually learning something by trying to build it.
+My interests lie at the intersection of **systems programming, backend engineering, databases, and AI infrastructure**.
 
-Currently focused on becoming better at turning ideas into complete,
-working and most of all , reliable systems.
+Currently spending most of my time with Rust, exploring database internals, distributed systems, and the engineering behind modern AI systems.
+
+I prefer understanding the architecture, trade-offs, and internals of a system rather than just putting together existing abstractions.
 
 ---
 
 <div align="center">
 
-## Skills
+## 🧊 Areas of Interest
+
+</div>
+
+- **Systems Programming** — Rust, memory management, concurrency, networking, Linux internals.
+- **Database Engineering** — Storage engines, indexing, vector databases, query execution.
+- **AI Infrastructure** — Inference engines, KV caching, batching, RAG infrastructure, agent systems.
+- **Backend Engineering** — APIs, distributed systems, databases, reliability and performance.
+- **Open Source** — Exploring contributions to Rust and infrastructure-focused projects.
+
+---
+
+<div align="center">
+
+## ⚙️ Technologies
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,nodejs,fastapi,postgres,docker,git,linux,java,cpp,go&perline=8" />
+<img src="https://skillicons.dev/icons?i=rust,python,cpp,linux,docker,postgres,redis,git,bash,go&perline=5" />
+
+<br><br>
+
+`Rust` · `Python` · `C++` · `Linux` · `PostgreSQL` · `Docker`
 
 </div>
 
@@ -47,48 +62,62 @@ working and most of all , reliable systems.
 
 <div align="center">
 
-## Currently
+## 🌨️ Currently Exploring
 
-`building` &nbsp;&nbsp; `learning` &nbsp;&nbsp; `experimenting`
+</div>
+
+| Area | Focus |
+|:---|:---|
+| Rust | Advanced Rust, systems programming, performance |
+| Databases | Building a vector database from scratch |
+| AI Systems | Inference architecture and AI infrastructure |
+| Linux | Networking, processes, kernel interfaces and containers |
+| Open Source | Understanding large Rust codebases and contributing upstream |
+
+---
+
+<div align="center">
+
+## 🏔️ Selected Projects
+
+</div>
+
+A few things I've built or worked on:
+
+- **AgentBreakrr** — HTTP stress testing and deterministic evaluation for AI agents.
+- **SIA SME** — Multi-agent AI system for SME workflows.
+- **BlackBox AI** — AI-focused project.
+- **RateForge** — Backend-oriented project.
+- **Settlement QnA** — Question-answering system.
+- **AcExams** — Academic-focused project.
+
+More experiments and ongoing work live in my repositories.
+
+---
+
+<div align="center">
+
+## 🌌 Beyond the Code
 
 <br>
 
-**Full-Stack Development** · **System Design** · **AI** · **DSA**
+Interested in how things work, from operating systems and networks to databases and neural networks.
 
-</div>
-
----
-
-<div align="center">
-
-## Things I've Built
-
-<br>
-
-`BlackBox AI` &nbsp; · &nbsp;
-`RateForge` &nbsp; · &nbsp;
-`Settlement QnA` &nbsp; · &nbsp;
-`AcExams`
-
-</div>
-
----
-
-<div align="center">
+Usually learning something new, breaking something, and figuring out why it broke.
 
 <br>
 
 <a href="mailto:kartikeysri202006@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-18344D?style=flat-square&logo=gmail&logoColor=EAF6FF" />
 </a>
-
 <a href="https://linkedin.com/in/kartikey-srivastava17">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-18344D?style=flat-square&logo=linkedin&logoColor=EAF6FF" />
 </a>
 
 <br><br>
 
-```text
-I try my best to build things worth keeping.
-```
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:79AFCB,50:18344D,100:0B1929&height=100&section=footer" width="100%" />
+
+<sub>❄️ I try my best to build things worth keeping.</sub>
+
 </div>
