@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1929,40:18344D,100:79AFCB&height=190&section=header&text=Kartikey%20Srivastava&fontSize=38&fontColor=EAF6FF&fontAlignY=38&desc=Building%20systems%20worth%20understanding.&descSize=14&descAlignY=60&descColor=C8E3F3" width="100%" />
 
-<img src="https://imgs.search.brave.com/4KXT2NtcWru4qs2toLALQncz_wQrqv6eyxWdA-QMRg0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9naWZk/Yi5jb20vaW1hZ2Vz/L3RodW1ibmFpbC9h/ZXN0aGV0aWMtcmVk/LXJvc2VzLTNsbGRz/bHV0ODhiemg1eGEu/Z2lm.gif" width=300px />
+<img src="https://imgs.search.brave.com/4KXT2NtcWru4qs2toLALQncz_wQrqv6eyxWdA-QMRg0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9naWZk/Yi5jb20vaW1hZ2Vz/L3RodW1ibmFpbC9h/ZXN0aGV0aWMtcmVk/LXJvc2VzLTNsbGRz/bHV0ODhiemg1eGEu/Z2lm.gif" width=400px />
 
 <br>
 
