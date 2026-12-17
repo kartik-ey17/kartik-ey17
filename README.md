@@ -6,7 +6,7 @@
 
 <br>
 
-**Computer Science Student · Systems · AI Infrastructure · Open Source**
+**Computer Science · Systems · AI Infrastructure**
 
 <br>
 
@@ -22,7 +22,7 @@
 
 </div>
 
-I'm a Computer Science student interested in understanding how software works beneath the abstractions and building reliable systems around that knowledge.
+I'm a 2nd year Computer Science student interested in understanding how software works beneath the abstractions and building reliable systems around that knowledge.
 
 My interests lie at the intersection of **systems programming, backend engineering, databases, and AI infrastructure**.
 
@@ -42,8 +42,6 @@ I prefer understanding the architecture, trade-offs, and internals of a system r
 - **Database Engineering** — Storage engines, indexing, vector databases, query execution.
 - **AI Infrastructure** — Inference engines, KV caching, batching, RAG infrastructure, agent systems.
 - **Backend Engineering** — APIs, distributed systems, databases, reliability and performance.
-- **Open Source** — Exploring contributions to Rust and infrastructure-focused projects.
-
 ---
 
 <div align="center">
@@ -52,7 +50,7 @@ I prefer understanding the architecture, trade-offs, and internals of a system r
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=rust,python,cpp,linux,docker,postgres,redis,git,bash,go&perline=5" />
+<img src="https://skillicons.dev/icons?i=rust,python,cpp,c,java,linux,docker,kubernetes,postman,postgres,redis,git,bash,go&perline=5" />
 
 <br><br>
 
@@ -68,13 +66,12 @@ I prefer understanding the architecture, trade-offs, and internals of a system r
 
 </div>
 
-| Area | Focus |
-|:---|:---|
-| Rust | Advanced Rust, systems programming, performance |
-| Databases | Building a vector database from scratch |
-| AI Systems | Inference architecture and AI infrastructure |
-| Linux | Networking, processes, kernel interfaces and containers |
-| Open Source | Understanding large Rust codebases and contributing upstream |
+|     Area   |                         Focus                           |
+|:-----------|:--------------------------------------------------------|
+|     Rust   |     Advanced Rust, systems programming, performance     |
+|  Databases |        Building a vector database from scratch          |
+| AI Systems |     Inference architecture and AI infrastructure        |
+|    Linux   | Networking, processes, kernel interfaces and containers |
 
 ---
 
@@ -85,7 +82,6 @@ I prefer understanding the architecture, trade-offs, and internals of a system r
 </div>
 
 - **AgentBreakrr** — HTTP stress testing and deterministic evaluation for AI agents.
-- **SIA SME** — Multi-agent AI system for SME workflows.
 - **BlackBox AI** — AI-focused project.
 - **RateForge** — Backend-oriented project.
 - **Settlement QnA** — Question-answering system.
@@ -118,6 +114,6 @@ Usually learning something new, breaking something, and figuring out why it brok
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:79AFCB,50:18344D,100:0B1929&height=100&section=footer" width="100%" />
 
-<sub>❄️ I try my best to build things worth keeping.</sub>
+<sub>❄️ I like to make cool stuff.</sub>
 
 </div>
