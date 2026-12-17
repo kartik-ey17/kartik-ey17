@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1929,40:18344D,100:79AFCB&height=190&section=header&text=Kartikey%20Srivastava&fontSize=38&fontColor=EAF6FF&fontAlignY=38&desc=Building%20systems%20worth%20understanding.&descSize=14&descAlignY=60&descColor=C8E3F3" width="100%" />
 
+<img src="https://media0.giphy.com/media/UrD2kVYt8AEQQnh1dz/giphy.gif" width="100%" />
+
 <br>
 
 **Computer Science Student · Systems · AI Infrastructure · Open Source**
@@ -81,8 +83,6 @@ I prefer understanding the architecture, trade-offs, and internals of a system r
 ## 🏔️ Selected Projects
 
 </div>
-
-A few things I've built or worked on:
 
 - **AgentBreakrr** — HTTP stress testing and deterministic evaluation for AI agents.
 - **SIA SME** — Multi-agent AI system for SME workflows.
